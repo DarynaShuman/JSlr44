@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Музичний плейлист — ЛР Об’єкти та масиви</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 800px; margin: 30px auto; line-height: 1.5; }
+    h1 { text-align: center; margin-bottom: 20px; }
+    button { margin: 5px 0; padding: 8px 15px; cursor: pointer; }
+    .out { background: #f7f7f7; padding: 10px; border-radius: 5px; white-space: pre-wrap; margin-top: 10px; }
+  </style>
+</head>
+<body>
+
+<h1>Музичний плейлист</h1>
+
+<p>Вибери дію:</p>
+
+<button onclick="showPlaylist()">Показати плейлист</button>
+<button onclick="addNewTrack()">Додати трек</button>
+<button onclick="removeTrack()">Видалити трек</button>
+<button onclick="searchArtist()">Знайти за виконавцем</button>
+<button onclick="filterGenre()">Фільтр за жанром</button>
+<button onclick="showTotalDuration()">Загальна тривалість</button>
+<button onclick="showLongest()">Найдовший трек</button>
+<button onclick="sortAsc()">Сортувати ↑</button>
+<button onclick="sortDesc()">Сортувати ↓</button>
+
+<div id="output" class="out"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
